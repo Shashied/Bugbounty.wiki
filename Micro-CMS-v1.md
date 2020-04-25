@@ -46,3 +46,12 @@ A javascript alert can be entered to the input filed. Clicking back on home will
 ![](https://github.com/Shashied/Bugbounty/blob/master/Images/2/6.PNG)
 ***
 ![](https://github.com/Shashied/Bugbounty/blob/master/Images/2/7.PNG)
+
+***
+***
+***
+# Flag3
+A payload can be inserted through the input fields to get the flag. Creating the page with a payload will give up the flag
+
+![](https://github.com/Shashied/Bugbounty/blob/master/Images/2/8.PNG)
+![](https://github.com/Shashied/Bugbounty/blob/master/Images/2/9.PNG)
